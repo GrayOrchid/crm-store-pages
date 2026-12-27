@@ -1,4 +1,4 @@
-import{a as e,i as t,n,o as r,r as i,s,t as o}from"./index-B2LoWuEU.js";var a={name:`check`,size:24,node:[[`path`,{d:`M20 6 9 17l-5-5`,key:`1gmf2c`}]]};a.node;var c=i(a),l=s(r(),1),u={telegram:{title:`Telegram`,base:`#f6f7f4`,paper:`#ffffff`,text:`#172a24`,accent:`#163e36`,ink:`#ffffff`,detail:`#f8c163`},ocean:{title:`Океан`,base:`#edf4fc`,paper:`#ffffff`,text:`#132c47`,accent:`#1858ac`,ink:`#ffffff`,detail:`#32c5cc`},lavender:{title:`Лаванда`,base:`#f4f0fc`,paper:`#fffdff`,text:`#322743`,accent:`#6941aa`,ink:`#ffffff`,detail:`#f0a3ce`},clay:{title:`Терракота`,base:`#f8f0e7`,paper:`#fffdf8`,text:`#462c24`,accent:`#a04025`,ink:`#ffffff`,detail:`#e8a32e`},cherry:{title:`Вишня`,base:`#fbf0f3`,paper:`#ffffff`,text:`#421f2d`,accent:`#99254d`,ink:`#ffffff`,detail:`#ff926b`},night:{title:`Ночь`,base:`#10151e`,paper:`#1e2735`,text:`#f1f5fb`,accent:`#8be5cb`,ink:`#102d27`,detail:`#7398ed`}},d={classic:{title:`Классика`,body:`system-ui, sans-serif`,heading:`Georgia, serif`},manrope:{title:`Manrope`,body:`Manrope, system-ui, sans-serif`,heading:`Manrope, system-ui, sans-serif`},lora:{title:`Lora`,body:`Lora, Georgia, serif`,heading:`Lora, Georgia, serif`},nunito:{title:`Nunito`,body:`Nunito, system-ui, sans-serif`,heading:`Nunito, system-ui, sans-serif`}},f={palette:`telegram`,font:`classic`};function p(e,t,n,r){function i(t,n){return`@font-face {
+import{a as e,i as t,n,o as r,r as i,s,t as o}from"./index-BneFNpMj.js";var a={name:`check`,size:24,node:[[`path`,{d:`M20 6 9 17l-5-5`,key:`1gmf2c`}]]};a.node;var c=i(a),l=s(r(),1),u={telegram:{title:`Telegram`,base:`#f6f7f4`,paper:`#ffffff`,text:`#172a24`,accent:`#163e36`,ink:`#ffffff`,detail:`#f8c163`},ocean:{title:`Океан`,base:`#edf4fc`,paper:`#ffffff`,text:`#132c47`,accent:`#1858ac`,ink:`#ffffff`,detail:`#32c5cc`},lavender:{title:`Лаванда`,base:`#f4f0fc`,paper:`#fffdff`,text:`#322743`,accent:`#6941aa`,ink:`#ffffff`,detail:`#f0a3ce`},clay:{title:`Терракота`,base:`#f8f0e7`,paper:`#fffdf8`,text:`#462c24`,accent:`#a04025`,ink:`#ffffff`,detail:`#e8a32e`},cherry:{title:`Вишня`,base:`#fbf0f3`,paper:`#ffffff`,text:`#421f2d`,accent:`#99254d`,ink:`#ffffff`,detail:`#ff926b`},night:{title:`Ночь`,base:`#10151e`,paper:`#1e2735`,text:`#f1f5fb`,accent:`#8be5cb`,ink:`#102d27`,detail:`#7398ed`}},d={classic:{title:`Классика`,body:`system-ui, sans-serif`,heading:`Georgia, serif`},manrope:{title:`Manrope`,body:`Manrope, system-ui, sans-serif`,heading:`Manrope, system-ui, sans-serif`},lora:{title:`Lora`,body:`Lora, Georgia, serif`,heading:`Lora, Georgia, serif`},nunito:{title:`Nunito`,body:`Nunito, system-ui, sans-serif`,heading:`Nunito, system-ui, sans-serif`}},f={palette:`telegram`,font:`classic`};function p(e,t,n,r){function i(t,n){return`@font-face {
       font-family: "${e}";
       font-weight: 400 700;
       font-display: swap;
@@ -389,12 +389,12 @@ function createShop({ products, promotion }) {
     <summary><span id="offer"></span><span id="pinToggle">Ввести код</span></summary>
     <div class="promoBody">
       <form id="pinForm">
-        <input id="pin" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="Пин-код акции" aria-label="Пин-код акции">
+        <input id="pin" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="Пин-код" aria-label="Пин-код акции">
         <button class="primary">Активировать</button>
       </form>
       <button id="removePin" hidden>Отменить скидку по коду</button>
       <p id="pinStatus" role="status"></p>
-      <small>Для каждого товара действует бо́льшая скидка. Скидки не складываются.</small>
+      <small>На каждый товар действует максимальная скидка. Скидки не складываются.</small>
     </div>
   </details>
   <div id="catalog">
